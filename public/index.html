@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jacob Springer</title>
+<meta name="description" content="Jacob Springer is an application developer in Cleveland, Ohio. C#/.NET, SQL, Python, JavaScript.">
+<meta property="og:title" content="Jacob Springer">
+<meta property="og:description" content="Application developer in Cleveland, Ohio. Projects, demos, and contact.">
+<meta property="og:url" content="https://jakemspringer.com/">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://jakemspringer.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="page">
+
+<header class="top">
+  <a class="name" href="/">Jacob Springer</a>
+  <nav aria-label="Site">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="intro">
+  <h1>I write the software that sits between a company's systems: the SQL, the integrations, and the internal tools people use every day.</h1>
+  <p class="lede">Application developer in Cleveland, Ohio. Mostly C#/.NET, SQL, Python, and JavaScript. Self-taught, by way of the help desk.</p>
+  <p class="now"><span class="label">Now</span> Finishing an Associate of Applied Business at Stark State College, December 2026.</p>
+</section>
+
+<section id="work" class="work" aria-labelledby="work-h">
+  <h2 id="work-h" class="section-h">Selected work</h2>
+
+  <article class="project">
+    <div class="meta">
+      <span>2026</span>
+      <span>Personal</span>
+    </div>
+    <div class="body">
+      <h3>Vault</h3>
+      <p>Income and spending explorer built as a full-stack exercise. A FastAPI service with bcrypt passwords and expiring JWTs owns the data; a Streamlit and Plotly dashboard reads everything through that API and never touches the database. Seeded with a year of generated transactions.</p>
+      <p class="stack">Python · FastAPI · SQLModel · SQLite · Streamlit · Plotly</p>
+      <p class="links">
+        <a href="https://jakemspringer-vault.streamlit.app/">Dashboard</a>
+        <a href="https://vault-api-gz3v.onrender.com/docs">API docs</a>
+        <a href="https://github.com/jakemspringer/vault">Code</a>
+      </p>
+      <p class="note">Log in with <code>demo</code> / <code>demo123</code>. Free hosting sleeps when idle, so the first load can take a minute.</p>
+    </div>
+  </article>
+
+  <article class="project">
+    <div class="meta">
+      <span>2026</span>
+      <span>Capstone</span>
+    </div>
+    <div class="body">
+      <h3>CampusConnect Events</h3>
+      <p>Event registration system for a college student services office: students find and sign up for events, organizers manage them, and a Power BI dashboard tracks fill rate, ratings, and participation. I led a team of three, set up the shared Azure SQL database, built the Flask site, and built the dashboard.</p>
+      <p class="stack">Python · Flask · Azure SQL · Azure App Service · Power BI</p>
+      <p class="links">
+        <a href="https://campusconnect-team2-akgvbueraahnh2aa.canadacentral-01.azurewebsites.net">Live site</a>
+      </p>
+      <p class="note">Built with Cole Points and Mohammed Abosamra for CSE236 at Stark State.</p>
+    </div>
+  </article>
+
+  <article class="project">
+    <div class="meta">
+      <span>2026</span>
+      <span>Personal</span>
+    </div>
+    <div class="body">
+      <h3>Class Trackers</h3>
+      <p>One checklist page per course, built from the syllabus, so a semester of assignments becomes something to tick off instead of something to remember. No accounts and no build step; progress stays in your browser.</p>
+      <p class="stack">HTML · CSS · JavaScript</p>
+      <p class="links">
+        <a href="https://jakemspringer.github.io/class-trackers/">Open</a>
+        <a href="https://github.com/jakemspringer/class-trackers">Code</a>
+      </p>
+    </div>
+  </article>
+
+  <article class="project">
+    <div class="meta">
+      <span>2026</span>
+      <span>Family</span>
+    </div>
+    <div class="body">
+      <h3>Secret Santa</h3>
+      <p>Gift exchange drawing for my family. Everyone is shuffled into a single loop with exclusions respected, and the pairs live only inside a Cloudflare Durable Object, so not even the admin can see who drew whom. Each person sets a PIN; five wrong tries locks the name for fifteen minutes.</p>
+      <p class="stack">JavaScript · Cloudflare Workers · Durable Objects</p>
+      <p class="links">
+        <a href="https://github.com/jakemspringer/secret-santa">Code</a>
+      </p>
+    </div>
+  </article>
+
+  <article class="project">
+    <div class="meta">
+      <span>2026</span>
+      <span>Utility</span>
+    </div>
+    <div class="body">
+      <h3>Walk-Up Counter</h3>
+      <p>Tray app for counting walk-up help desk requests. One big button, space to add, minus to undo, daily totals and history saved to a JSON file next to the exe.</p>
+      <p class="stack">C# · .NET · WinForms</p>
+      <p class="links">
+        <a href="https://github.com/jakemspringer/walkup-counter">Code</a>
+      </p>
+    </div>
+  </article>
+</section>
+
+<section id="about" class="about" aria-labelledby="about-h">
+  <h2 id="about-h" class="section-h">About</h2>
+  <div class="prose">
+    <p>I started in customer service in 2022, moved to desktop support a year later, and have been writing software full time since 2025. Everything I know about programming I picked up on the job or on my own time.</p>
+    <p>The work I like best is the unglamorous middle: designing a schema, pinning down the business rules, and getting two systems to agree on what an order actually is. Most of my personal projects start as a fix for something that annoyed me.</p>
+  </div>
+</section>
+
+<section id="contact" class="contact" aria-labelledby="contact-h">
+  <h2 id="contact-h" class="section-h">Contact</h2>
+  <ul class="contact-list">
+    <li><span class="label">Email</span><a href="mailto:hi@jakemspringer.com">hi@jakemspringer.com</a></li>
+    <li><span class="label">GitHub</span><a href="https://github.com/jakemspringer">jakemspringer</a></li>
+    <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/jakemspringer/">jakemspringer</a></li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="foot">
+  <span>© 2026 Jacob Springer</span>
+  <span>Cleveland, Ohio</span>
+</footer>
+
+</div>
+</body>
+</html>
