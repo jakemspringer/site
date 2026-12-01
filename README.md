@@ -6,4 +6,6 @@ Personal site. Static HTML and CSS served by Cloudflare Workers static assets. N
 - Preview locally: `npx wrangler dev`
 - Deploy: `npx wrangler deploy` (or push to `main` with Workers Builds connected).
 
-Fonts: IBM Plex Sans and Plex Mono, self-hosted, SIL Open Font License (`public/fonts/OFL.txt`).
+- `src/index.js`: redirects `www` to the apex, everything else is served from `public/`.
+
+Fonts: IBM Plex Sans and Plex Mono (SIL Open Font License), loaded from jsDelivr (Fontsource 5.1.1).
