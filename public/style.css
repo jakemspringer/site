@@ -47,7 +47,10 @@ h1 + .location { margin-top: 3px; }
 .intro { font-size: 17px; line-height: 1.5; }
 
 .links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; list-style: none; padding: 0; font-size: 14px; }
-.contact { margin-top: 12px; gap: 6px 18px; }
+.contact { margin-top: 12px; gap: 2px 4px; align-items: center; }
+.contact a { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; text-decoration: none; }
+.contact a:hover { text-decoration: none; }
+.contact svg { display: block; width: 18px; height: 18px; }
 .location { color: var(--muted); font-size: 14px; }
 
 .facts {
@@ -93,8 +96,11 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8p
   h1 { font-size: 28px; margin: 0 0 4px; }
   .intro, .contact { grid-column: 1 / -1; }
   .intro { font-size: 16px; margin-top: 16px; }
-  .contact { margin-top: 10px; gap: 4px 16px; }
+  .contact { margin-top: 10px; gap: 0 2px; }
+  .contact a { width: 44px; height: 44px; }
+  .contact svg { width: 20px; height: 20px; }
   .links a { display: inline-block; padding: 3px 0; }
+  .contact a { display: inline-flex; padding: 0; }
   footer a { display: inline-block; padding: 3px 0; }
   .facts { margin: 18px 0 24px; padding: 12px 0; font-size: 14px; }
   .facts > div { grid-template-columns: 1fr; gap: 0; }
