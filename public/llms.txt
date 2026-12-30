@@ -1,0 +1,23 @@
+# Jacob Springer
+
+> Application developer in Cleveland, Ohio. Builds system integrations, including EDI and API connections between business platforms, plus internal tools and SQL databases.
+
+## Pages
+
+- [Homepage](https://jakemspringer.com/index.md): Markdown copy of the homepage, including experience, education, certificates, projects, and contact links.
+
+## Profiles
+
+- [GitHub](https://github.com/jakemspringer): Source repositories and profile.
+- [LinkedIn](https://www.linkedin.com/in/jakemspringer): Professional profile.
+- [X](https://x.com/jakem_springer): X profile.
+- [Email](mailto:jakemspringer@gmail.com): jakemspringer@gmail.com
+
+## Projects
+
+- [Oura MCP Server](https://github.com/jakemspringer/oura-mcp-server): Remote MCP server that gives AI assistants read-only access to Oura Ring data via OAuth. TypeScript, Cloudflare Workers, D1, OAuth 2.0.
+- [Vault](https://github.com/jakemspringer/vault): Income and spending app with a FastAPI REST API and JWT authentication. Python, FastAPI, SQLModel, SQLite, Streamlit.
+- [Vault dashboard](https://jakemspringer-vault.streamlit.app/): Streamlit and Plotly dashboard that reads generated data exclusively through the API.
+- [Vault API docs](https://vault-api-gz3v.onrender.com/docs): API documentation for Vault.
+- [Secret Santa](https://github.com/jakemspringer/secret-santa): Gift exchange web app with random assignments and configurable exclusions. JavaScript, Cloudflare Workers, Durable Objects.
+- [More projects on GitHub](https://github.com/jakemspringer?tab=repositories): Additional public repositories.
